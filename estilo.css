@@ -1,0 +1,105 @@
+/* ===== Estilo geral da página ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0b0b; /* Fundo escuro */
+    color: #fff; /* Texto branco */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* ===== Cabeçalho ===== */
+header {
+    background-color: #e10600; /* Vermelho F1 */
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    color: #fff;
+}
+
+/* ===== Galeria de imagens ===== */
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px;
+}
+
+.galeria img {
+    width: 300px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #e10600;
+    transition: transform 0.3s ease;
+}
+
+/* Efeito de zoom ao passar o mouse */
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== Títulos das seções ===== */
+h2 {
+    color: #e10600;
+    margin-top: 40px;
+}
+
+/* ===== Estilo da tabela ===== */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 12px;
+}
+
+/* Cabeçalho da tabela */
+th {
+    background-color: #e10600;
+}
+
+/* Linhas alternadas da tabela */
+tr:nth-child(even) {
+    background-color: #111;
+}
+
+/* ===== Rodapé ===== */
+footer {
+    background-color: #222;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* ===== Botão de curiosidades ===== */
+#btnCuriosidade {
+    background-color: #e10600;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse no botão */
+#btnCuriosidade:hover {
+    background-color: #ff2d2d;
+}
+
+/* Texto que mostra a curiosidade */
+#curiosidade {
+    margin-top: 20px;
+    font-style: italic;
+    color: #ccc;
+}
